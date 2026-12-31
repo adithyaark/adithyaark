@@ -1,4 +1,4 @@
-# About Me:
+<!-- # About Me:
 Passionate AI enthusiast, innovating for the future.
 
 
@@ -21,4 +21,43 @@ Passionate AI enthusiast, innovating for the future.
 ---
 [![](https://visitcount.itsvg.in/api?id=adithyaark&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --> -->
+
+# Hi, I'm Adithya 👋
+
+### AI Engineer | Computer Vision | Multimodal AI | Generative AI
+
+I'm an AI & Software Engineering professional with a background in Artificial Intelligence and hands-on experience in Machine Learning, Computer Vision, Generative AI, and Data Engineering.
+
+Currently working as Project Staff at NITK Surathkal, exploring AI-driven solutions and research-oriented engineering.
+
+### 🔬 Areas of Interest
+- Computer Vision & Deep Learning
+- Multimodal AI and Representation Learning
+- Generative AI, LLMs & RAG
+- 3D Vision and Human Pose Estimation
+- Machine Learning Engineering
+
+### 🛠️ Technical Skills
+
+**Languages:** Python, SQL, JavaScript
+
+**AI/ML:** PyTorch, TensorFlow, Scikit-learn, OpenCV, Transformers
+
+**Generative AI:** LangChain, LlamaIndex, RAG, Vector Databases
+
+**Data Engineering:** Apache Airflow, Databricks, PySpark, AWS S3
+
+**Backend & Deployment:** FastAPI, Streamlit, Docker, PostgreSQL, Git
+
+### 🚀 Featured Projects
+
+- **GradeAid:** AI-powered short-answer evaluation and feedback using semantic similarity and NLP.
+- **DocAssist:** Retrieval-Augmented Generation system for document-grounded medical question answering.
+- **Multimodal Image-to-Story Generation:** Image captioning, LLM-based storytelling and text-to-speech.
+- **Reinforcement Learning Portfolio Management:** Comparative implementation of PPO, DDPG and TD3.
+
+### 📫 Connect
+- LinkedIn: [Your LinkedIn URL]
+- Email: [Your Professional Email]
+- GitHub: [adithyaark](https://github.com/adithyaark)

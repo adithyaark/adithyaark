@@ -51,4 +51,4 @@ AI & Software Engineering professional with a B.Tech in Artificial Intelligence.
 - **RL Portfolio Management** – Reinforcement learning for portfolio optimization.
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/adithya-r-k-nambiar-5a692b393/) · [Email](adithya6119@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/adithya-r-k-nambiar-5a692b393/) 

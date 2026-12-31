@@ -25,39 +25,30 @@ Passionate AI enthusiast, innovating for the future.
 
 # Hi, I'm Adithya 👋
 
-### AI Engineer | Computer Vision | Multimodal AI | Generative AI
+### AI Engineer | Computer Vision | Generative AI
 
-I'm an AI & Software Engineering professional with a background in Artificial Intelligence and hands-on experience in Machine Learning, Computer Vision, Generative AI, and Data Engineering.
+AI & Software Engineering professional with a B.Tech in Artificial Intelligence. Currently working as Project Staff at **NITK Surathkal**, exploring AI-driven solutions and research.
 
-Currently working as Project Staff at NITK Surathkal, exploring AI-driven solutions and research-oriented engineering.
-
-### 🔬 Areas of Interest
+### 🔬 Interests
 - Computer Vision & Deep Learning
-- Multimodal AI and Representation Learning
-- Generative AI, LLMs & RAG
-- 3D Vision and Human Pose Estimation
-- Machine Learning Engineering
+- Multimodal AI
+- Generative AI & RAG
+- LLMs and Representation Learning
 
-### 🛠️ Technical Skills
-
+### 🛠️ Tech Stack
 **Languages:** Python, SQL, JavaScript
 
-**AI/ML:** PyTorch, TensorFlow, Scikit-learn, OpenCV, Transformers
+**AI/ML:** PyTorch, TensorFlow, OpenCV, Scikit-learn
 
-**Generative AI:** LangChain, LlamaIndex, RAG, Vector Databases
+**GenAI:** LangChain, LlamaIndex, Transformers, Vector Databases
 
-**Data Engineering:** Apache Airflow, Databricks, PySpark, AWS S3
-
-**Backend & Deployment:** FastAPI, Streamlit, Docker, PostgreSQL, Git
+**Backend & Data:** FastAPI, PostgreSQL, Databricks, AWS, Airflow
 
 ### 🚀 Featured Projects
-
-- **GradeAid:** AI-powered short-answer evaluation and feedback using semantic similarity and NLP.
-- **DocAssist:** Retrieval-Augmented Generation system for document-grounded medical question answering.
-- **Multimodal Image-to-Story Generation:** Image captioning, LLM-based storytelling and text-to-speech.
-- **Reinforcement Learning Portfolio Management:** Comparative implementation of PPO, DDPG and TD3.
+- **GradeAid** – LLM-powered answer evaluation and feedback.
+- **DocAssist** – RAG-based medical document assistant.
+- **From Pixels to Stories** – Image captioning and AI storytelling.
+- **RL Portfolio Management** – Reinforcement learning for portfolio optimization.
 
 ### 📫 Connect
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your Professional Email]
-- GitHub: [adithyaark](https://github.com/adithyaark)
+[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/adithyaark)
